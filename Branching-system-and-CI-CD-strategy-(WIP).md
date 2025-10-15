@@ -1,5 +1,3 @@
-# Branching & Release Strategy (PyPI + Maven Central)
-
 We maintain two long-lived branches:
 
 * **`main`** — production-ready.
