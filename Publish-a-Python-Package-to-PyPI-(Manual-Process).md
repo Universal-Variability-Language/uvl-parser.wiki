@@ -1,5 +1,3 @@
-# Publish a Python Package to PyPI (Manual Process)
-
 This guide explains how we build and upload the package to PyPI **by hand**, using the provided `Makefile`.
 
 > Directory layout assumed: the distributable Python project lives in `./python/` and the generated parser code is written into `./python/uvl`.
