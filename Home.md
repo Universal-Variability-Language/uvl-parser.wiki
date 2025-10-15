@@ -6,7 +6,7 @@ This wiki page is inetnded when you are compiling yourself the UVL parser.
 
 ## Java parser docs
 * Compiling the [[parser]]
-* Uploading artifacts to [[Maven central]]
+* [[Publish the Java Parser to Maven Central (Manual Process)]]
 
 ## Python parser docs
 * [[Compiling the python parser]]
