@@ -8,8 +8,6 @@
 1. Create a Sonatype (OSSRH) account and request access for your **Group ID** (e.g., `io.github.yourname` or your domain).
 2. When Sonatype confirms, you’ll be able to deploy to the staging repository at `s01.oss.sonatype.org`.
 
-> I’ll tailor snippets if you tell me your final **groupId/artifactId**.
-
 ---
 
 ## 1) Prerequisites on your machine
