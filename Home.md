@@ -5,7 +5,7 @@ This wiki page is inetnded when you are compiling yourself the UVL parser.
 * Branching system and CI/CD strategy (WIP)
 
 ## Java parser docs
-* Compiling the [[parser]]
+* [[Compiling the java parser]]
 * [[Publish the Java Parser to Maven Central (Manual Process)]]
 
 ## Python parser docs
@@ -13,4 +13,4 @@ This wiki page is inetnded when you are compiling yourself the UVL parser.
 * [[Publish a Python Package to PyPI (Manual Process)]]
 
 ## Javascript parser docs
-* Compiling the [[javascript parser]]
+* [[Compiling the javascript parser]]
